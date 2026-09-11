@@ -1,5 +1,5 @@
 ## Home
-- [Home](https://github.com/smarchena/dooms-legion/wiki/home)
+- [Ir a Home](Home)
 
 ## About
 - [About](https://github.com/smarchena/dooms-legion/wiki/about)
