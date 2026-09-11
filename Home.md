@@ -2,5 +2,6 @@
 
 Algún texto de relleno
 
-## Subtítulo
+### Contact
+Ir aquí para el [contacto](https://github.com/smarchena/dooms-legion/wiki/Contact)
 
